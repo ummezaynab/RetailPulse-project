@@ -1,0 +1,50 @@
+:root {
+  --bg: #F4F1EA;
+  --panel: #FFFFFF;
+  --ink: #23252B;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Inter", sans-serif;
+}
+
+/* DARK charcoal cards on the butter background */
+.glass {
+  background: rgba(24, 26, 32, 0.92);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(124, 58, 237, 0.25);
+  box-shadow: 0 6px 24px rgba(35, 37, 43, 0.18);
+  color: #F5F6F8;
+}
+
+.glow-text {
+  text-shadow: 0 2px 24px rgba(124, 58, 237, 0.35);
+}
+
+/* Page-level text (on butter bg) = dark */
+.text-white { color: #23252B !important; }
+.text-gray-200 { color: #343741 !important; }
+.text-gray-300 { color: #4A4E58 !important; }
+.text-gray-400 { color: #5A5E69 !important; }
+.text-gray-500 { color: #6E7280 !important; }
+.text-gray-600 { color: #8A8F9C !important; }
+.text-black { color: #FFFFFF !important; }
+
+/* INSIDE dark cards = light text */
+.glass .text-white, .glass.text-white { color: #FFFFFF !important; }
+.glass .text-gray-200 { color: #E4E6EB !important; }
+.glass .text-gray-300 { color: #C9CDD6 !important; }
+.glass .text-gray-400 { color: #AEB3BE !important; }
+.glass .text-gray-500 { color: #9AA0AC !important; }
+.glass .text-gray-600 { color: #7C828E !important; }
+
+/* BRIGHT icons & accents inside the dark cards */
+.glass .text-violet { color: #A78BFA !important; }
+.glass .text-cyan { color: #22D3EE !important; }
+.glass .text-glow { color: #818CF8 !important; }
+
+/* Dark dropdowns so they match the cards */
+.bg-panel { background-color: #2A2D36 !important; }
+select option { background: #2A2D36; color: #F5F6F8; }
